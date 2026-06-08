@@ -76,7 +76,7 @@ TensorFlow의 `image_dataset_from_directory()` 함수를 사용하여 폴더명�
 ---
 
 ## CNN 모델 설계
-<img width="640" height="480" alt="딥러닝 1" src="https://github.com/user-attachments/assets/7260260f-9377-48a8-8e45-549a64a0c57f" />
+
 
 본 프로젝트에서는 이미지 분류를 위해 CNN 모델을 사용하였다.
 
@@ -130,10 +130,11 @@ CNN은 이미지의 특징을 추출하는 Convolution Layer와 특징을 압축
 
 ### Accuracy Graph
 
-![Accuracy Graph](딥러닝1.png)
+<img width="640" height="480" alt="딥러닝 1" src="https://github.com/user-attachments/assets/7260260f-9377-48a8-8e45-549a64a0c57f" />
+
 
 그래프를 통해 Epoch가 증가할수록 학습 정확도와 검증 정확도가 함께 증가하는 것을 확인할 수 있었다.
-<img width="541" height="132" alt="딥러닝 2" src="https://github.com/user-attachments/assets/c02c8344-cbc3-4776-b7b3-0c43b8505d54" />
+
 
 최종 Validation Accuracy는 약 88~90% 수준으로 나타났으며, 날씨 이미지 분류 모델이 안정적으로 학습되었음을 확인할 수 있었다.
 
@@ -214,7 +215,7 @@ Softmax 출력값 중 가장 높은 값을 활용하여 신뢰도를 계산하�
 
 ### 실행 결과
 
-![Prediction Result](딥러닝2.jpg)
+<img width="541" height="132" alt="딥러닝 2" src="https://github.com/user-attachments/assets/c02c8344-cbc3-4776-b7b3-0c43b8505d54" />
 
 입력된 이미지는 비가 오는 날씨 이미지였으며, 모델은 이를 rainy 클래스로 분류하였다.
 
